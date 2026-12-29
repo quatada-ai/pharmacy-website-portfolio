@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 font-body text-charcoal antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    @apply bg-forest-200 text-forest-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-forest-700 px-7 py-3.5 text-sm font-semibold text-cream-50 shadow-soft transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-forest-800 hover:shadow-lift focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 active:translate-y-0 active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-forest-700/15 bg-white/80 px-7 py-3.5 text-sm font-semibold text-forest-800 transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-forest-700/30 hover:bg-white hover:shadow-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 active:translate-y-0 active:scale-[0.98];
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cream-50 px-7 py-3.5 text-sm font-semibold text-forest-800 shadow-soft transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-white hover:shadow-lift focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream-50 active:translate-y-0 active:scale-[0.98];
+  }
+
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full bg-sage-100 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-forest-700;
+  }
+
+  .section-heading {
+    @apply font-display text-3xl font-semibold tracking-display text-forest-900 sm:text-4xl;
+  }
+
+  .view-all-link {
+    @apply inline-flex shrink-0 items-center gap-1.5 rounded-full text-sm font-semibold text-forest-700 transition-colors hover:text-forest-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700;
+  }
+
+  .view-all-link svg {
+    @apply transition-transform duration-300;
+  }
+
+  .view-all-link:hover svg {
+    @apply translate-x-1;
+  }
+}
